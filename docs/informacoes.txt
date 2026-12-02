@@ -37,3 +37,23 @@ D = DELETE = DELETAR
 JSON_PRETTY_PRINT = LER CARACTERES ESPECIAIS
 
 JSON_UNESCAPED_UNICODE = LER CARACTERES ESPECIAIS
+
+
+PARA LARAVEL
+
+use Illuminate\Support\Facades\DB;
+
+// CRUD PARA LIDAR COM OS REGISTROS DA TABELA
+
+$produtos0 = DB::select("SELECT * FROM produtos WHERE preco > 100");
+$produtos1 = DB::select0ne("SELECT * FROM produtos WHERE id = ? AND nome = ?", [$id, $nome])
+$produtos2 = DB::insert("INSERT INTO produtos (id, nome, preco) VALUES (?, ?, ?)", [$id, $nome, $preco]);
+$produtos3 = DB::update("UPDATE");
+$produtos4 = DB::delete("DELETE");
+
+// statement para lidar com a TABELA
+$geral = DB::statement("ALTER TABLE | CREATE TABLE | DROP TABLE");
+
+_________________________________________________________________________
+
+php artisan make:migration create_produtos_table
