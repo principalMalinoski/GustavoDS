@@ -55,7 +55,11 @@ $produtos4 = DB::delete("DELETE");
 $geral = DB::statement("ALTER TABLE | CREATE TABLE | DROP TABLE");
 
 _________________________________________________________________________
-
+ABORTING
+cd ..
+rm -rf www
+git clone
+ ____________________________________________________________________________
 php artisan make:migration create_produtos_table
 
 php artisan migrate
