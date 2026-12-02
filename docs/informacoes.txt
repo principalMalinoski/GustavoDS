@@ -57,3 +57,5 @@ $geral = DB::statement("ALTER TABLE | CREATE TABLE | DROP TABLE");
 _________________________________________________________________________
 
 php artisan make:migration create_produtos_table
+
+php artisan migrate
